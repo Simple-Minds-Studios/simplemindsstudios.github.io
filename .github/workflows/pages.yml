@@ -44,6 +44,17 @@ jobs:
           mkdir -p _site/screening-room
           cp -a _screening_source/website/. _site/screening-room/
           test -s _site/screening-room/index.html
+      - name: Render Screening Room sharing assets
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y librsvg2-bin
+          cd _site/screening-room/assets
+          rsvg-convert -w 1200 -h 630 social-preview.svg -o social-preview.png
+          rsvg-convert -w 1200 -h 630 social-preview.svg -o twitter-preview.png
+          rsvg-convert -w 180 -h 180 favicon.svg -o apple-touch-icon.png
+          rsvg-convert -w 32 -h 32 favicon.svg -o favicon-32.png
+          rsvg-convert -w 16 -h 16 favicon.svg -o favicon-16.png
+          rsvg-convert -w 512 -h 512 favicon.svg -o profile-icon.png
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
