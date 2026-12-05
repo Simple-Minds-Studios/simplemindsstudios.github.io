@@ -253,6 +253,17 @@
       "url": null,
       "repository": "https://github.com/Simple-Minds-Studios/.github",
       "slug": "github"
+    },
+    {
+      "repo": "the-screening-room",
+      "title": "The Screening Room",
+      "category": "Cinema & Culture",
+      "status": "Founding programme",
+      "description": "A film society exploring cinema through six viewing lenses and an editorial journal.",
+      "steward": "Simple Minds Studios",
+      "url": "https://simplemindsstudios.com/screening-room/",
+      "repository": "https://github.com/Simple-Minds-Studios/the-screening-room",
+      "slug": "the-screening-room"
     }
   ]
 }
