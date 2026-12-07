@@ -55,6 +55,20 @@ jobs:
           rsvg-convert -w 32 -h 32 favicon.svg -o favicon-32.png
           rsvg-convert -w 16 -h 16 favicon.svg -o favicon-16.png
           rsvg-convert -w 512 -h 512 favicon.svg -o profile-icon.png
+      - name: Check out THE OTHER SENSES
+        uses: actions/checkout@v4
+        with:
+          repository: Simple-Minds-Studios/the-other-senses
+          ref: main
+          path: _other_senses_source
+          persist-credentials: false
+      - name: Integrate THE OTHER SENSES into production
+        run: |
+          mkdir -p _site/the-other-senses
+          cp _other_senses_source/index.html _site/the-other-senses/
+          cp -a _other_senses_source/assets _site/the-other-senses/
+          test -s _site/the-other-senses/index.html
+          test -s _site/the-other-senses/assets/favicon.svg
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
