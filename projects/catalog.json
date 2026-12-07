@@ -264,6 +264,17 @@
       "url": "https://simplemindsstudios.com/screening-room/",
       "repository": "https://github.com/Simple-Minds-Studios/the-screening-room",
       "slug": "the-screening-room"
+    },
+    {
+      "repo": "the-other-senses",
+      "title": "THE OTHER SENSES",
+      "category": "Experimental Arts",
+      "status": "Exhibition in preparation",
+      "description": "Eight independently commissioned computational artworks exploring perception, memory and emergence.",
+      "steward": "Bart Salazar",
+      "url": "https://simplemindsstudios.com/the-other-senses/",
+      "repository": "https://github.com/Simple-Minds-Studios/the-other-senses",
+      "slug": "the-other-senses"
     }
   ]
 }
