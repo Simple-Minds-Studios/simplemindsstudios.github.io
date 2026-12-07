@@ -69,6 +69,11 @@ jobs:
           cp -a _other_senses_source/assets _site/the-other-senses/
           test -s _site/the-other-senses/index.html
           test -s _site/the-other-senses/assets/favicon.svg
+          for gallery in 001-a-world-unaware 002-periphery 003-unborn 004-limen-anamnesis 005-load-bearing-doubt 006-unrule 007-the-unlit-choir 008-the-arithmetic-of-being; do
+            mkdir -p "_site/the-other-senses/artworks/$gallery"
+            cp "_other_senses_source/artworks/$gallery/index.html" "_site/the-other-senses/artworks/$gallery/index.html"
+            test -s "_site/the-other-senses/artworks/$gallery/index.html"
+          done
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
