@@ -74,6 +74,14 @@ jobs:
             cp "_other_senses_source/artworks/$gallery/index.html" "_site/the-other-senses/artworks/$gallery/index.html"
             test -s "_site/the-other-senses/artworks/$gallery/index.html"
           done
+      - name: Render THE OTHER SENSES sharing assets
+        run: |
+          cd _site/the-other-senses/assets
+          rsvg-convert -w 1200 -h 630 social-preview.svg -o social-preview.png
+          rsvg-convert -w 180 -h 180 favicon.svg -o apple-touch-icon.png
+          rsvg-convert -w 32 -h 32 favicon.svg -o favicon-32.png
+          rsvg-convert -w 16 -h 16 favicon.svg -o favicon-16.png
+          rsvg-convert -w 512 -h 512 favicon.svg -o profile-icon.png
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
